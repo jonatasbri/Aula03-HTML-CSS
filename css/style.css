@@ -1,0 +1,78 @@
+seletor da classe quadrado_laranja
+.quadrado_laranja {
+    /* largura */
+    width: 200px;
+    /* altura */
+    height: 200px;
+    /* cor de fundo */
+    background-color: orange;
+    /* cor do texto */
+    color: white;
+    /* tipo de exibição */
+    display: flex;
+    /* alinhamento horizontal do texto */
+    justify-content: center;
+    /* alinhamento vertical do texto */
+    align-items: center;
+    /* margem do quadrado */
+    margin: 20px;
+    /* preenchimento do quadrado */
+    padding: 50px;
+    /* borda do quadrado */
+    border: 5px solid #000;
+}
+
+/* seletor da classe quadrado_azul   */
+.quadrado_azul {
+    /* largura */
+    width: 200px;
+    /* altura */
+    height: 200px;
+    /* cor de fundo */
+    background-color: blue;
+    /* cor do texto */
+    color: white;
+    /* tipo de exibição */
+    display: flex;
+    /* alinhamento horizontal do texto */
+    justify-content: center;
+    /* alinhamento vertical do texto */
+    align-items: center;
+    /* margem do quadrado */
+    margin: 20px;
+    /* preenchimento do quadrado */
+    padding: 50px;
+    /* borda do quadrado */
+    border: 5px solid #000;
+}
+
+.caixa {
+    /* largura */
+    width: 800px;
+    /* altura */
+    height: 400px;
+    /* cor de fundo */
+   border: 2px solid #000;
+   /* tipo de exibição */
+   display: flex;
+   /* alinhamento horizontal */
+   justify-content: space-around;
+    /* alinhamento vertical */
+   align-items: center;
+   background-color: cornflowerblue;
+
+}
+
+.cx01{
+    width: 300px;
+    height: 300px;
+    background-color: orange;
+    border: 2px solid #000;
+}
+
+.cx02{
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    border: 2px solid #000;
+}
